@@ -8,6 +8,10 @@ vim.opt.tabstop = 4      -- 画面上のタブ幅
 vim.opt.shiftwidth = 4   -- 自動インテント時のスペース数
 vim.opt.softtabstop = 4  -- Tabキーを押した時のスペース数
 
+---折りたたみ設定
+vim.opt.foldmethod = "indent"
+vim.opt.foldlevel = 99
+
 ---クリップボード設定
 ---OSのシステムクリップボードとNeovimのレジスタを統合する
 vim.opt.clipboard = "unnamedplus"
